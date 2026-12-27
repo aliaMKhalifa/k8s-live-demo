@@ -27,9 +27,9 @@ spec:
               containerPort: 9898
           env:
             - name: PODINFO_UI_COLOR
-              value: "#2e7d32"         # live edit: change to "#2e7d32" (green)
+              value: "#34577c"         # live edit: change to "#2e7d32" (green)
             - name: PODINFO_UI_MESSAGE
-              value: "Version 2"       # live edit: change to "Version 2"
+              value: "Version 1"       # live edit: change to "Version 2"
           readinessProbe:
             httpGet:
               path: /readyz
